@@ -43,6 +43,7 @@
   function detectVisitorOs() {
     const ua = (navigator.userAgent || "").toLowerCase();
     if (ua.includes("linux") && !ua.includes("android")) return "linux";
+    if (ua.includes("macintosh") && !("ontouchend" in document)) return "mac";
     return "win";
   }
 
@@ -771,6 +772,18 @@
         ]
       },
       {
+        key: "mac",
+        role: "core",
+        stepBadge: d.stepCoreBadge,
+        name: d.mac.name,
+        req: d.mac.req,
+        primaryLabel: d.mac.primary,
+        primaryUrl: state.assets.macDmgArm,
+        subs: [
+          { label: d.mac.subIntel, url: state.assets.macDmgX64 }
+        ]
+      },
+      {
         key: "linux",
         role: "core",
         stepBadge: d.stepCoreBadge,
@@ -846,6 +859,8 @@
       state.assets.linuxDebX64 = findUrl(/amd64\.deb$/i) || state.assets.linuxDebX64;
       state.assets.linuxAppImageX64 = findUrl(/x86_64\.AppImage$/i) || state.assets.linuxAppImageX64;
       state.assets.linuxDebArm = findUrl(/arm64\.deb$/i) || state.assets.linuxDebArm;
+      state.assets.macDmgArm = findUrl(/arm64\.dmg$/i) || state.assets.macDmgArm;
+      state.assets.macDmgX64 = findUrl(/x64\.dmg$/i) || state.assets.macDmgX64;
       state.assets.androidApk = findUrl(/\.apk$/i) || state.assets.androidApk;
 
       renderDownloads();
