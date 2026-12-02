@@ -1196,7 +1196,7 @@ html[lang="en"] .section-kicker {
    ========================================================================== */
 .download-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 22px;
 }
 
@@ -1411,6 +1411,12 @@ html[lang="en"] .section-kicker {
 /* ==========================================================================
    10. Responsive Breakpoints & Reduced Motion
    ========================================================================== */
+@media (max-width: 1280px) {
+  .download-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 1024px) {
   .main-nav {
     display: none;

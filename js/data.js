@@ -8,21 +8,23 @@ window.TIBYAN_SITE_DATA = {
     "email": "social.7.space.1@gmail.com",
     "facebook": "https://www.facebook.com/profile.php?id=61596381595016",
     "releasesApi": "https://api.github.com/repos/indrolocas-wq/tibyan-hub-releases/releases/latest",
-    "fallbackDesktopVer": "1.0.38",
+    "fallbackDesktopVer": "1.0.40",
     "fallbackAndroidVer": "0.10.2",
     "fallbackAssets": {
-      "winSetupX64": "https://github.com/indrolocas-wq/tibyan-hub-releases/releases/download/v1.0.38/TibyanHub-1.0.38-x64-setup.exe",
-      "winPortX64": "https://github.com/indrolocas-wq/tibyan-hub-releases/releases/download/v1.0.38/TibyanHub-1.0.38-x64-portable.exe",
-      "winSetupArm": "https://github.com/indrolocas-wq/tibyan-hub-releases/releases/download/v1.0.38/TibyanHub-1.0.38-arm64-setup.exe",
-      "linuxDebX64": "https://github.com/indrolocas-wq/tibyan-hub-releases/releases/download/v1.0.38/TibyanHub-1.0.38-amd64.deb",
-      "linuxAppImageX64": "https://github.com/indrolocas-wq/tibyan-hub-releases/releases/download/v1.0.38/TibyanHub-1.0.38-x86_64.AppImage",
-      "linuxDebArm": "https://github.com/indrolocas-wq/tibyan-hub-releases/releases/download/v1.0.38/TibyanHub-1.0.38-arm64.deb",
+      "winSetupX64": "https://github.com/indrolocas-wq/tibyan-hub-releases/releases/download/v1.0.40/TibyanHub-1.0.40-x64-setup.exe",
+      "winPortX64": "https://github.com/indrolocas-wq/tibyan-hub-releases/releases/download/v1.0.40/TibyanHub-1.0.40-x64-portable.exe",
+      "winSetupArm": "https://github.com/indrolocas-wq/tibyan-hub-releases/releases/download/v1.0.40/TibyanHub-1.0.40-arm64-setup.exe",
+      "linuxDebX64": "https://github.com/indrolocas-wq/tibyan-hub-releases/releases/download/v1.0.40/TibyanHub-1.0.40-amd64.deb",
+      "linuxAppImageX64": "https://github.com/indrolocas-wq/tibyan-hub-releases/releases/download/v1.0.40/TibyanHub-1.0.40-x86_64.AppImage",
+      "linuxDebArm": "https://github.com/indrolocas-wq/tibyan-hub-releases/releases/download/v1.0.40/TibyanHub-1.0.40-arm64.deb",
+      "macDmgArm": "https://github.com/indrolocas-wq/tibyan-hub-releases/releases/download/v1.0.40/TibyanHub-1.0.40-arm64.dmg",
+      "macDmgX64": "https://github.com/indrolocas-wq/tibyan-hub-releases/releases/download/v1.0.40/TibyanHub-1.0.40-x64.dmg",
       "androidApk": "https://github.com/indrolocas-wq/tibyan-hub-releases/releases/download/v1.0.38/TibyanHub-0.10.2.apk"
     }
   },
   "ar": {
     "metaTitle": "تبيان هب (Tibyan Hub) — المنظومة الدراسية للسنة الأولى إعلام آلي",
-    "metaDesc": "منظومة تعليمية متكاملة للحاسوب (Windows و Linux) والهاتف واللوحي (Android) لطلبة السنة الأولى إعلام آلي (L1 Informatique) بالجامعات الجزائرية: كتب مدققة، فيديوهات مقسمة، مختبرات دون إنترنت، ومرافقة ذكية مع نور.",
+    "metaDesc": "منظومة تعليمية متكاملة للحاسوب (Windows و macOS و Linux) والهاتف واللوحي (Android) لطلبة السنة الأولى إعلام آلي (L1 Informatique) بالجامعات الجزائرية: كتب مدققة، فيديوهات مقسمة، مختبرات دون إنترنت، ومرافقة ذكية مع نور.",
     "brandTitle": "تبيان هب",
     "brandSub": "Tibyan Hub · L1 Informatique",
     "langToggleLabel": "English",
@@ -39,10 +41,10 @@ window.TIBYAN_SITE_DATA = {
       "eyebrow": "السنة الأولى إعلام آلي (L1 Informatique) · الحاسوب أساسي والهاتف رفيق مكمّل",
       "title": "كل ما تحتاجه لسنتك الأولى، مرتّب في مكان واحد — ومعك نور.",
       "lead": "ودّع فوضى الملفات المبعثرة وصدمة الانتقال اللغوي في الجامعة. يعمل «تبيان هب» أساساً على حاسوبك (Windows أو Linux) ليجمع كتب الدراسة المُدقَّقة، الكتيّبات المصغّرة، فيديوهات الشرح المقسّمة، المختبرات دون إنترنت، و«نور» — مع تطبيق مكمّل على هاتفك (Android) يرتبط بحاسوبك للمراجعة السريعة والكاميرا الذكية.",
-      "primaryCta": "حمّل نسخة الحاسوب (Windows / Linux)",
+      "primaryCta": "حمّل نسخة الحاسوب",
       "videoCta": "شاهد الفيديو التعريفي (60 ثانية)",
       "checks": [
-        "الحاسوب إجباري (Windows / Linux) + الهاتف مكمّل له",
+        "الحاسوب إجباري (Windows / macOS / Linux) + الهاتف مكمّل له",
         "تجربة مجانية شاملة لمدة 48 ساعة تبدأ من الحاسوب",
         "يعمل دون إنترنت في ركائزه الأساسية"
       ],
@@ -63,7 +65,7 @@ window.TIBYAN_SITE_DATA = {
       },
       {
         "num": "PC + 1",
-        "label": "محطة أساسية إجبارية على الحاسوب (Windows / Linux) + رفيق مكمّل على هاتف ولوحي Android"
+        "label": "محطة أساسية إجبارية على الحاسوب (Windows / macOS / Linux) + رفيق مكمّل على هاتف ولوحي Android"
       }
     ],
     "theater": {
@@ -512,6 +514,12 @@ window.TIBYAN_SITE_DATA = {
         "subPort": "نسخة محمولة Portable (x64)",
         "subArm": "مثبّت Windows ARM64"
       },
+      "mac": {
+        "name": "macOS",
+        "req": "المحطة الأساسية الإجبارية لأجهزة Mac (macOS 11+). أول مرة: انقر بالزر الأيمن على التطبيق ثم «فتح» (النسخة غير موثّقة لدى Apple بعد)، ثم يُفتح عادياً. التحديث يدوي: حمّل ملف ‎.dmg الجديد عند الإشعار",
+        "primary": "تحميل لأجهزة Apple Silicon (M1–M4)",
+        "subIntel": "نسخة Mac بمعالج Intel"
+      },
       "linux": {
         "name": "Linux",
         "req": "المحطة الأساسية الإجبارية لتوزيعات Ubuntu / Debian / Mint وسائر التوزيعات الحديثة (x86_64 و ARM64)",
@@ -546,7 +554,7 @@ window.TIBYAN_SITE_DATA = {
   },
   "en": {
     "metaTitle": "Tibyan Hub — The Complete Study System for First-Year Computer Science",
-    "metaDesc": "A unified desktop (Windows & Linux) and mobile (Android phone & tablet) learning system for first-year Computer Science (L1 Informatique) students in Algeria: verified books, segmented videos, offline labs, and Socratic AI with Nour.",
+    "metaDesc": "A unified desktop (Windows, macOS & Linux) and mobile (Android phone & tablet) learning system for first-year Computer Science (L1 Informatique) students in Algeria: verified books, segmented videos, offline labs, and Socratic AI with Nour.",
     "brandTitle": "Tibyan Hub",
     "brandSub": "تبيان هب · L1 Informatique",
     "langToggleLabel": "العربية",
@@ -563,10 +571,10 @@ window.TIBYAN_SITE_DATA = {
       "eyebrow": "First-Year Computer Science (L1 Informatique) · Desktop Required · Mobile Companion",
       "title": "Everything you need for your first year, structured in one place — with Nour beside you.",
       "lead": "Replace scattered handouts and first-year language shock with one coherent desktop study system. Tibyan Hub runs primarily on your computer (Windows or Linux) to unite verified study books, mini-books, segmented videos, offline coding & maths labs, and Nour — complemented by an Android phone companion linked via QR.",
-      "primaryCta": "Download for PC (Windows / Linux)",
+      "primaryCta": "Download for PC",
       "videoCta": "Watch 60s Promo Video",
       "checks": [
-        "PC Required (Windows / Linux) + Android Companion",
+        "PC Required (Windows / macOS / Linux) + Android Companion",
         "Full 48-hour free trial starting on your PC",
         "Offline-first core study & coding tools"
       ],
@@ -587,7 +595,7 @@ window.TIBYAN_SITE_DATA = {
       },
       {
         "num": "PC + 1",
-        "label": "Mandatory desktop core (Windows / Linux) + paired Android phone & tablet companion"
+        "label": "Mandatory desktop core (Windows / macOS / Linux) + paired Android phone & tablet companion"
       }
     ],
     "theater": {
@@ -1035,6 +1043,12 @@ window.TIBYAN_SITE_DATA = {
         "primary": "Download Windows Installer (x64)",
         "subPort": "Portable EXE (x64)",
         "subArm": "Windows ARM64 Installer"
+      },
+      "mac": {
+        "name": "macOS",
+        "req": "Required core desktop app for Macs (macOS 11+). First launch: right-click the app and choose Open (not yet notarized by Apple); after that it opens normally. Updates are manual: download the new .dmg when notified",
+        "primary": "Download for Apple Silicon (M1–M4)",
+        "subIntel": "Intel Mac version"
       },
       "linux": {
         "name": "Linux",
