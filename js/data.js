@@ -8,6 +8,7 @@ window.TIBYAN_SITE_DATA = {
     "email": "social.7.space.1@gmail.com",
     "facebook": "https://www.facebook.com/profile.php?id=61596381595016",
     "releasesApi": "https://api.github.com/repos/indrolocas-wq/tibyan-hub-releases/releases/latest",
+    "visitsApi": "https://tibyan-license.halonime15.workers.dev/api/v1/site-visit",
     "fallbackDesktopVer": "1.0.40",
     "fallbackAndroidVer": "0.10.2",
     "fallbackAssets": {
@@ -40,7 +41,7 @@ window.TIBYAN_SITE_DATA = {
     "hero": {
       "eyebrow": "السنة الأولى إعلام آلي (L1 Informatique) · الحاسوب أساسي والهاتف رفيق مكمّل",
       "title": "كل ما تحتاجه لسنتك الأولى، مرتّب في مكان واحد — ومعك نور.",
-      "lead": "ودّع فوضى الملفات المبعثرة وصدمة الانتقال اللغوي في الجامعة. يعمل «تبيان هب» أساساً على حاسوبك (Windows أو Linux) ليجمع كتب الدراسة المُدقَّقة، الكتيّبات المصغّرة، فيديوهات الشرح المقسّمة، المختبرات دون إنترنت، و«نور» — مع تطبيق مكمّل على هاتفك (Android) يرتبط بحاسوبك للمراجعة السريعة والكاميرا الذكية.",
+      "lead": "ودّع فوضى الملفات المبعثرة وصدمة الانتقال اللغوي في الجامعة. يعمل «تبيان هب» أساساً على حاسوبك (Windows أو macOS أو Linux) ليجمع كتب الدراسة المُدقَّقة، الكتيّبات المصغّرة، فيديوهات الشرح المقسّمة، المختبرات دون إنترنت، و«نور» — مع تطبيق مكمّل على هاتفك (Android) يرتبط بحاسوبك للمراجعة السريعة والكاميرا الذكية.",
       "primaryCta": "حمّل نسخة الحاسوب",
       "videoCta": "شاهد الفيديو التعريفي (60 ثانية)",
       "checks": [
@@ -150,7 +151,7 @@ window.TIBYAN_SITE_DATA = {
           "heading": "الحاسوب إجباري للدراسة والتطبيق، والهاتف رفيق مكمّل في جيبك",
           "body": "لا يعمل تطبيق أندرويد منفرداً ولا يغني عن الحاسوب؛ بل يرتبط بحاسوبك المفعَّل بمسح رمز QR ليكمّل تجربتك خارج البيت: راجع بطاقات التكرار المتباعد (Leitner) في الحافلة، صوّر محاولتك الورقية لترسلها فوراً إلى حاسوبك، وتابع الدوري الأسبوعي.",
           "points": [
-            "يتطلّب تثبيت البرنامج وتفعيله على حاسوبك (Windows أو Linux) أولاً ثم ربطه بمسح QR",
+            "يتطلّب تثبيت البرنامج وتفعيله على حاسوبك (Windows أو macOS أو Linux) أولاً ثم ربطه بمسح QR",
             "تحديد هدف يومي مرن للبطاقات (10 أو 20 أو 30 بطاقة) ومزامنة التقدّم على الشبكة نفسها",
             "منافسة أسبوعية شريفة بالأسماء المستعارة ضمن فرق طلابية من جامعتك"
           ],
@@ -394,7 +395,7 @@ window.TIBYAN_SITE_DATA = {
       "currency": "د.ج",
       "quote": "«ادعمنا بوجبة طاكوس (450 د.ج) واستفد من كنز معرفي لسنتك الدراسية الأولى»",
       "perks": [
-        "يُفعَّل أساساً على حاسوبك (Windows أو Linux — إجباري) ويشمل ربط هاتفك الأندرويد كرفيق مكمّل عبر QR",
+        "يُفعَّل أساساً على حاسوبك (Windows أو macOS أو Linux — إجباري) ويشمل ربط هاتفك الأندرويد كرفيق مكمّل عبر QR",
         "جميع كتب الدراسة، الكتيّبات المصغّرة، كتب التمارين، الفيديوهات المقسّمة، والمعجم الثلاثي",
         "مختبر الخوارزميات و C/C++، المذكرة الرياضية، محاكي الامتحانات، البطاقات، والدوري الأسبوعي",
         "الشراء عبر الصفحة الرسمية (وقريباً الدفع الآلي بالبطاقة الذهبية و CIB عبر Chargily)"
@@ -402,7 +403,7 @@ window.TIBYAN_SITE_DATA = {
       "buyLabel": "اطلب رمز التفعيل عبر الصفحة الرسمية",
       "trialBox": {
         "title": "تجربة مجانية شاملة لمدة 48 ساعة (على الحاسوب)",
-        "body": "حمّل البرنامج على حاسوبك (Windows أو Linux) وجرّب جميع المقاييس والمختبرات وأدوات المراجعة بنفسك لمدة يومين كاملين قبل اتخاذ قرار الشراء.",
+        "body": "حمّل البرنامج على حاسوبك (Windows أو macOS أو Linux) وجرّب جميع المقاييس والمختبرات وأدوات المراجعة بنفسك لمدة يومين كاملين قبل اتخاذ قرار الشراء.",
         "cta": "حمّل نسخة الحاسوب وجرّب مجاناً"
       },
       "grantBox": {
@@ -446,7 +447,7 @@ window.TIBYAN_SITE_DATA = {
         {
           "aud": "student",
           "q": "هل الحاسوب إجباري لتجربة «تبيان هب»، أم يمكنني الاكتفاء بالهاتف وحده؟",
-          "a": "الحاسوب (بنظام Windows أو Linux) إجباري وأساسي لتشغيل التطبيق وتفعيله؛ لأن دراسة الإعلام الآلي تتطلّب كتابة برامج C والخوارزميات وتتبّعها، وصياغة البراهين الرياضية، وقراءة الكتب بجانب الفيديو ومحاكي الامتحان على شاشة كاملة. أمّا تطبيق الهاتف (Android) فهو رفيق مكمّل للتجربة فقط (ولا يعمل منفرداً)، يرتبط بحاسوبك بمسح رمز QR لمراجعة البطاقات في الطريق وتصوير أوراق حلولك لإرسالها إلى حاسوبك."
+          "a": "الحاسوب (بنظام Windows أو macOS أو Linux) إجباري وأساسي لتشغيل التطبيق وتفعيله؛ لأن دراسة الإعلام الآلي تتطلّب كتابة برامج C والخوارزميات وتتبّعها، وصياغة البراهين الرياضية، وقراءة الكتب بجانب الفيديو ومحاكي الامتحان على شاشة كاملة. أمّا تطبيق الهاتف (Android) فهو رفيق مكمّل للتجربة فقط (ولا يعمل منفرداً)، يرتبط بحاسوبك بمسح رمز QR لمراجعة البطاقات في الطريق وتصوير أوراق حلولك لإرسالها إلى حاسوبك."
         },
         {
           "aud": "student",
@@ -503,7 +504,7 @@ window.TIBYAN_SITE_DATA = {
     "downloads": {
       "kicker": "التحميل الرسمي المباشر",
       "title": "ابدأ تجربتك المجانية (48 ساعة) من حاسوبك أولاً",
-      "desc": "الحاسوب (Windows أو Linux) إجباري لبدء التجربة وتفعيلها، بينما يُربط تطبيق الهاتف (Android) بحاسوبك لاحقاً كرفيق مكمّل.",
+      "desc": "الحاسوب (Windows أو macOS أو Linux) إجباري لبدء التجربة وتفعيلها، بينما يُربط تطبيق الهاتف (Android) بحاسوبك لاحقاً كرفيق مكمّل.",
       "recommendedBadge": "موصى به لحاسوبك",
       "stepCoreBadge": "الخطوة 1 · أساسي وإجباري",
       "stepCompanionBadge": "الخطوة 2 · مكمّل للحاسوب فقط",
@@ -532,7 +533,8 @@ window.TIBYAN_SITE_DATA = {
         "req": "رفيق مكمّل فقط للهواتف واللوحيات (Android 11+) — لا يعمل منفرداً؛ يتطلّب ربطه بحاسوبك المفعَّل عبر مسح رمز QR",
         "primary": "تحميل رفيق الهاتف واللوحي (APK)"
       },
-      "liveStatusPrefix": "أحدث إصدار منشور:"
+      "liveStatusPrefix": "أحدث إصدار منشور:",
+      "visitsLabel": "زيارات الموقع:"
     },
     "contact": {
       "kicker": "تواصل مباشر",
@@ -570,7 +572,7 @@ window.TIBYAN_SITE_DATA = {
     "hero": {
       "eyebrow": "First-Year Computer Science (L1 Informatique) · Desktop Required · Mobile Companion",
       "title": "Everything you need for your first year, structured in one place — with Nour beside you.",
-      "lead": "Replace scattered handouts and first-year language shock with one coherent desktop study system. Tibyan Hub runs primarily on your computer (Windows or Linux) to unite verified study books, mini-books, segmented videos, offline coding & maths labs, and Nour — complemented by an Android phone companion linked via QR.",
+      "lead": "Replace scattered handouts and first-year language shock with one coherent desktop study system. Tibyan Hub runs primarily on your computer (Windows, macOS or Linux) to unite verified study books, mini-books, segmented videos, offline coding & maths labs, and Nour — complemented by an Android phone companion linked via QR.",
       "primaryCta": "Download for PC",
       "videoCta": "Watch 60s Promo Video",
       "checks": [
@@ -680,7 +682,7 @@ window.TIBYAN_SITE_DATA = {
           "heading": "Your PC is mandatory for deep study; your phone complements it on the go",
           "body": "The Android app does not run standalone and never replaces your computer; instead, it pairs with your activated PC via QR code for Leitner flashcard reviews on the bus, wireless paper photography straight to your PC, and the Weekly League.",
           "points": [
-            "Requires installing and activating on your Windows or Linux PC first, then pairing in one QR scan",
+            "Requires installing and activating on your Windows, macOS or Linux PC first, then pairing in one QR scan",
             "Healthy daily new-card goals (10, 20, or 30 cards/day) synced seamlessly over local Wi-Fi",
             "Optional pseudonym-only Weekly Inter-University League & 7-student study squads"
           ],
@@ -924,7 +926,7 @@ window.TIBYAN_SITE_DATA = {
       "currency": "DZD",
       "quote": "«Support us with a taco meal (450 DZD) and get a treasure of knowledge for your first year»",
       "perks": [
-        "Activates on your computer (Windows or Linux — required) and includes pairing your Android phone as a companion via QR",
+        "Activates on your computer (Windows, macOS or Linux — required) and includes pairing your Android phone as a companion via QR",
         "Full access to Study Books, Mini-Books, Graded Exercise Books, Segmented Videos, and the 420-term Glossary",
         "Includes offline Algorithms & C/C++ Lab, Maths Notebook, Exam Simulator, Leitner Cards, and Weekly League",
         "Available via the official page (with automated Edahabia & CIB checkout via Chargily coming soon)"
@@ -932,7 +934,7 @@ window.TIBYAN_SITE_DATA = {
       "buyLabel": "Get Your Activation Code via Official Page",
       "trialBox": {
         "title": "Full 48-Hour Free Trial (Starts on PC)",
-        "body": "Download Tibyan Hub on your Windows or Linux computer and explore the real books, labs, flashcards, and exam simulator for 48 hours before paying a single dinar.",
+        "body": "Download Tibyan Hub on your Windows, macOS or Linux computer and explore the real books, labs, flashcards, and exam simulator for 48 hours before paying a single dinar.",
         "cta": "Download for PC & Try Free"
       },
       "grantBox": {
@@ -976,7 +978,7 @@ window.TIBYAN_SITE_DATA = {
         {
           "aud": "student",
           "q": "Is a computer mandatory to use Tibyan Hub, or can I study on my phone alone?",
-          "a": "A computer (Windows or Linux) is mandatory and serves as your primary workspace — mastering first-year Computer Science requires writing and tracing real C/Algorithme code, building mathematical proofs, and reading books side-by-side with lessons on a full screen. The Android app is strictly a companion (it does not run standalone): once you install and activate on your PC, you link your phone in one QR scan to review flashcards on the go and snap handwritten work straight to your PC."
+          "a": "A computer (Windows, macOS or Linux) is mandatory and serves as your primary workspace — mastering first-year Computer Science requires writing and tracing real C/Algorithme code, building mathematical proofs, and reading books side-by-side with lessons on a full screen. The Android app is strictly a companion (it does not run standalone): once you install and activate on your PC, you link your phone in one QR scan to review flashcards on the go and snap handwritten work straight to your PC."
         },
         {
           "aud": "student",
@@ -1033,7 +1035,7 @@ window.TIBYAN_SITE_DATA = {
     "downloads": {
       "kicker": "Official Direct Downloads",
       "title": "Start Your 48-Hour Free Trial on Your PC First",
-      "desc": "A Windows or Linux computer is mandatory to run and activate Tibyan Hub; the Android app pairs with your PC afterwards as a pocket companion.",
+      "desc": "A Windows, macOS or Linux computer is mandatory to run and activate Tibyan Hub; the Android app pairs with your PC afterwards as a pocket companion.",
       "recommendedBadge": "Recommended for Your PC",
       "stepCoreBadge": "Step 1 · Required PC Core",
       "stepCompanionBadge": "Step 2 · PC Companion Only",
@@ -1062,7 +1064,8 @@ window.TIBYAN_SITE_DATA = {
         "req": "Companion app only for Android 11+ phones & tablets — does not run standalone; pairs with your activated PC via QR scan",
         "primary": "Download Phone Companion (APK)"
       },
-      "liveStatusPrefix": "Latest published release:"
+      "liveStatusPrefix": "Latest published release:",
+      "visitsLabel": "Site visits:"
     },
     "contact": {
       "kicker": "Direct Contact",

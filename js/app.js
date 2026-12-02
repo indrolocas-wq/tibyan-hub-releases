@@ -25,8 +25,9 @@
     isMobileVisitor: /(android|iphone|ipad|ipod|mobile)/i.test(navigator.userAgent || ""),
     copiedLink: false,
     releaseTag: "v" + DATA.links.fallbackDesktopVer,
-    releaseDate: "2026-11-22",
-    assets: Object.assign({}, DATA.links.fallbackAssets)
+    releaseDate: "2026-12-02",
+    assets: Object.assign({}, DATA.links.fallbackAssets),
+    visits: null
   };
 
   function detectInitialLang() {
@@ -835,7 +836,8 @@
       .join("");
 
     if (statusEl) {
-      statusEl.innerHTML = `${esc(d.liveStatusPrefix)} <strong class="mono">${esc(state.releaseTag)}</strong> · <span class="mono">${esc(state.releaseDate)}</span>`;
+      statusEl.innerHTML = `${esc(d.liveStatusPrefix)} <strong class="mono">${esc(state.releaseTag)}</strong> · <span class="mono">${esc(state.releaseDate)}</span>` +
+        (state.visits != null ? ` · ${esc(d.visitsLabel)} <strong class="mono">${esc(String(state.visits))}</strong>` : "");
     }
   }
 
@@ -864,6 +866,21 @@
       state.assets.androidApk = findUrl(/\.apk$/i) || state.assets.androidApk;
 
       renderDownloads();
+    } catch (_) {}
+  }
+
+  // the visit counter (licence Worker, /api/v1/site-visit): a browser counts once a day (localStorage), no cookie
+  async function countVisit() {
+    if (!DATA.links.visitsApi) return;
+    const today = new Date().toISOString().slice(0, 10);
+    let fresh = true;
+    try { fresh = localStorage.getItem("tbyn-visit-day") !== today; } catch (_) {}
+    try {
+      const res = await fetch(DATA.links.visitsApi, { method: "POST", body: JSON.stringify({ new: fresh }) });
+      if (!res.ok) return;
+      const j = await res.json();
+      try { localStorage.setItem("tbyn-visit-day", today); } catch (_) {}
+      if (Number.isFinite(j.total)) { state.visits = j.total; renderDownloads(); }
     } catch (_) {}
   }
 
@@ -1005,5 +1022,6 @@
     renderAll();
     initScrollAndReveal();
     hydrateLatestRelease();
+    countVisit();
   });
 })();
