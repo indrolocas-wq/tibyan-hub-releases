@@ -10,7 +10,7 @@ window.TIBYAN_SITE_DATA = {
     "releasesApi": "https://api.github.com/repos/indrolocas-wq/tibyan-hub-releases/releases/latest",
     "visitsApi": "https://tibyan-license.halonime15.workers.dev/api/v1/site-visit",
     "fallbackDesktopVer": "1.0.40",
-    "fallbackAndroidVer": "0.10.2",
+    "fallbackAndroidVer": "0.12.0",
     "fallbackAssets": {
       "winSetupX64": "https://github.com/indrolocas-wq/tibyan-hub-releases/releases/download/v1.0.40/TibyanHub-1.0.40-x64-setup.exe",
       "winPortX64": "https://github.com/indrolocas-wq/tibyan-hub-releases/releases/download/v1.0.40/TibyanHub-1.0.40-x64-portable.exe",
@@ -20,7 +20,7 @@ window.TIBYAN_SITE_DATA = {
       "linuxDebArm": "https://github.com/indrolocas-wq/tibyan-hub-releases/releases/download/v1.0.40/TibyanHub-1.0.40-arm64.deb",
       "macDmgArm": "https://github.com/indrolocas-wq/tibyan-hub-releases/releases/download/v1.0.40/TibyanHub-1.0.40-arm64.dmg",
       "macDmgX64": "https://github.com/indrolocas-wq/tibyan-hub-releases/releases/download/v1.0.40/TibyanHub-1.0.40-x64.dmg",
-      "androidApk": "https://github.com/indrolocas-wq/tibyan-hub-releases/releases/download/v1.0.38/TibyanHub-0.10.2.apk"
+      "androidApk": "https://github.com/indrolocas-wq/tibyan-hub-releases/releases/download/v1.0.40/TibyanHub-0.12.0.apk"
     }
   },
   "ar": {
