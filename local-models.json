@@ -1,5 +1,5 @@
 {
- "v": 2,
+ "v": 3,
  "updated": "2026-12-22",
  "about": "Local models offered by Tibyan Hub («نور على حاسوبي»). The app reads this file (raw, main branch) and adds new models or updates the figures of known ones (same alias) without a new release. Fields: alias (the runtime's own name), gb (memory it takes, GB), q (quality for a student 1-10, Arabic first), label, note (Arabic), vision, nothink, over (above 8 GB), active (GB read per word, mixture-of-experts), ctx, effort (reasoning_effort sent with each question: none, low, medium, high). Runtimes: ollama, mlx.",
  "models": {
@@ -21,6 +21,15 @@
     "active": 7.2,
     "label": "Gemma 4 · 12B",
     "note": "من Google: لغات كثيرة، ويقرأ الصور: لحاسوب بذاكرة 16 جيجا سريعة أو كرت شاشة 12 جيجا",
+    "vision": true,
+    "effort": "none"
+   },
+   {
+    "alias": "gemma4:e4b",
+    "q": 7.2,
+    "gb": 6.6,
+    "label": "Gemma 4 · 8B (E4B)",
+    "note": "من Google، أخفّ من 12B: لغات كثيرة ويقرأ الصور: لحاسوب بذاكرة 16 جيجا أو كرت شاشة 8 جيجا",
     "vision": true,
     "effort": "none"
    },
@@ -63,17 +72,6 @@
     "effort": "none"
    },
    {
-    "alias": "qwen3.6:35b",
-    "q": 9.2,
-    "gb": 23,
-    "active": 3.5,
-    "label": "Qwen3.6 · 35B",
-    "note": "كبير وسريع، ويقرأ الصور: لحاسوب بذاكرة 32 جيجا",
-    "vision": true,
-    "over": true,
-    "effort": "none"
-   },
-   {
     "alias": "gemma4:31b",
     "q": 9.3,
     "gb": 20,
@@ -96,10 +94,10 @@
    {
     "alias": "qwen4:35b-a3b",
     "q": 10,
-    "gb": 28,
+    "gb": 23,
     "active": 3.5,
     "label": "Qwen4 · 35B",
-    "note": "الأحدث من Qwen (ديسمبر 2026)، تنزيله 37 جيجا ويحتاج آخر إصدار من Ollama: لحاسوب بذاكرة 48 جيجا أو كرت شاشة 32 جيجا",
+    "note": "الأحدث من Qwen (ديسمبر 2026)، تنزيله 37 جيجا ويحتاج آخر إصدار من Ollama، ويقرأ الصور: لحاسوب بذاكرة 32 جيجا أو كرت شاشة 24 جيجا",
     "vision": true,
     "over": true,
     "effort": "none"
@@ -110,15 +108,6 @@
     "gb": 3.4,
     "label": "Qwen3.5 · 4B",
     "note": "الأفضل لحاسوب بذاكرة 8 جيجا، ويقرأ الصور",
-    "vision": true,
-    "effort": "none"
-   },
-   {
-    "alias": "gemma4:e4b",
-    "q": 7,
-    "gb": 6.6,
-    "label": "Gemma 4 · E4B",
-    "note": "من Google، خفيف: لغات كثيرة ويقرأ الصور",
     "vision": true,
     "effort": "none"
    },
